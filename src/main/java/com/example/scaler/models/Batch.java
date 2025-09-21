@@ -1,0 +1,18 @@
+package com.example.scaler.models;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.EnumType;
+import jakarta.persistence.Enumerated;
+import lombok.Getter;
+import lombok.Setter;
+
+@Setter
+@Getter
+@Entity
+public class Batch extends BaseModel{
+
+    private String name;
+    @Enumerated(EnumType.ORDINAL)
+    private Schedule schedule;
+
+}
